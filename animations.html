@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="div">
+        <img src="banner2.jpg" alt="">
+        <img src="banner3.jpg" alt="">
+        <img src="banner4.jpg" alt="">
+        <img src="banner5.jpg" alt="">
+    </div>
+</body>
+</html>
+
+<style>
+    @keyframes move{
+        0%{background-color: red; left:0;}
+        25%{background-color: yellow;left:100px}
+        50%{background-color: greenyellow;left:200px}
+        75%{background-color: green; left: 300px}
+        100%{background-color: darkslategray; left: 0px}
+    }
+    .div{
+        height: 30vh;
+        width: 50vw;
+        /* position: relative; */
+        position: absolute;
+        background-color: cyan;
+        margin: auto;
+        animation-name: move;
+        animation-duration: 5s;
+        animation-iteration-count: infinite;
+        animation-direction: alternate;
+        display: flex;
+
+        /* animation-iteration-count: number of times the animation happens; */
+        animation-timing-function: ease-in-out;
+    }
+    .div img{
+        height: 29vh;
+        width: 29vh;
+    }
+</style>
